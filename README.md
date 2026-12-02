@@ -144,11 +144,12 @@ Every instrument that publishes a figure checks the STAR-CCM+ version and the Ja
 5. [Audit a Macro for Invented and Deprecated Calls](https://community.sw.siemens.com/s/question/0D5Vb00001MkZ4UKAV/simcenter-starccm-macros-with-ai-56-audit-a-macro-for-invented-deprecated-calls)
 6. [Stress-Test a Grounded Macro Against a Recording](https://community.sw.siemens.com/s/question/0D5Vb00001NKFrkKAH/simcenter-starccm-macros-with-ai-66-stresstest-a-grounded-macro-against-a-recording)
 
-**Simcenter STAR-CCM+ Agentic Macros** (7 parts, 1 published). Adds a compile loop, a batch runner and the token economy work whose "before" numbers are the table above. Each part lands here as a tag.
+**Simcenter STAR-CCM+ Agentic Macros** (7 parts, 2 published). Adds a compile loop, a batch runner and the token economy work whose "before" numbers are the table above. Each part lands here as a tag.
 
 1. [Compile by Hand, Read the Real Errors](https://community.sw.siemens.com/s/question/0D5Vb00001gGHQnKAO/simcenter-starccm-agentic-macros-17-compile-by-hand-read-the-real-errors)
+2. [Give the Server a Compiler and Close the Loop](https://community.sw.siemens.com/s/question/0D5Vb00001ntq4iKAA/simcenter-starccm-agentic-macros-27-give-the-server-a-compiler-and-close-the-loop)
 
-Tags: `series1` marks the tree that corresponds to Part 2 of the first series; `agentic1` marks the tree that Part 1 of the second series links to.
+Tags: `series1` marks the tree that corresponds to Part 2 of the first series; `agentic1` and `agentic2` mark the trees that Parts 1 and 2 of the second series link to.
 
 ## Related
 

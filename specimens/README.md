@@ -78,6 +78,6 @@ A second axis exists for a specimen that is a pair of macros for one task rather
 | `aero-forces-by-group` | published | 2606 Build 21.04.007 | 25.0.1 | `compiles` | written against the Javadoc through this server | [Agentic Macros, Part 1](https://community.sw.siemens.com/s/question/0D5Vb00001gGHQnKAO/simcenter-starccm-agentic-macros-17-compile-by-hand-read-the-real-errors) |
 | `plane-table-export-ref` | grounded | 2606 Build 21.04.007 | 25.0.1 | `runs` | written against the Javadoc through this server | Series 1, Part 6 |
 | `plane-table-export-ref` | recorded | 2606 Build 21.04.007 | 25.0.1 | `runs` | recorded in the STAR-CCM+ GUI | Series 1, Part 6 |
-| `cpe-views` | published | 2606 Build 21.04.007 | 25.0.1 | `does-not-compile` | written from earlier macros and the Javadoc through this server, as its removed header stated (see `notes.md`) | none (reserved, Agentic Macros) |
+| `cpe-views` | published | 2606 Build 21.04.007 | 25.0.1 | `does-not-compile` | written from earlier macros and the Javadoc through this server, as its removed header stated (see `notes.md`) | [Agentic Macros, Part 2](https://community.sw.siemens.com/s/question/0D5Vb00001ntq4iKAA/simcenter-starccm-agentic-macros-27-give-the-server-a-compiler-and-close-the-loop) |
 
 No row is filled from memory or by analogy with the row above it. A row is added only once its transcript has been captured.

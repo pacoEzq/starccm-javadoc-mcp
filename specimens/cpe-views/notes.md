@@ -37,4 +37,4 @@ It stops at the compiler. Nothing here says what the macro does when it runs, an
 
 ## Citation
 
-Reserved for Agentic Macros, Part 2, which is not published yet. The index row reads `none (reserved, Agentic Macros)` until it is.
+Cited by [Agentic Macros, Part 2](https://community.sw.siemens.com/s/question/0D5Vb00001ntq4iKAA/simcenter-starccm-agentic-macros-27-give-the-server-a-compiler-and-close-the-loop), which gives the server its `compile` tool and uses this macro as its specimen: the reader downloads it from this folder and asks for one round of compile, look up and compile again. The index row read `none (reserved, Agentic Macros)` until that part was published.
