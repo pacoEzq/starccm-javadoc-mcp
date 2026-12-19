@@ -2,6 +2,12 @@
 
 What changed in the server, newest first. Version numbers follow [Semantic Versioning](https://semver.org/): a new minor number adds features and keeps every existing setup working. What the 1.1 changes save, measured in November 2026, is in the README, [What the 1.1 changes save](README.md#what-the-11-changes-save).
 
+## 1.3.0 (2026-12-19)
+
+### The notebook also keeps what `get_doc` read (2026-12-19)
+
+Until now the notebook only wrote a line when `search_api` was asked for a class and a method; a class page opened with `get_doc` left nothing. Now each class page read with `get_doc` leaves one line, `Class: name(ParamType, ...): ReturnType; ...`, with the methods the page declares, in the page's order, without constructors and without package names. The line stops at the last whole signature that fits in 600 characters and ends in `(+N)` when N methods are left out. A page with no methods of its own leaves no line, and a page read twice leaves one. These lines share the 4,000-character cap with the others, oldest dropped first. As before, the notebook is off unless `STARCCM_MCP_CUADERNO` is set and never changes what `search_api` or `get_doc` return.
+
 ## 1.2.0 (2026-11-23)
 
 ### Optional `compile` tool (2026-11-23)

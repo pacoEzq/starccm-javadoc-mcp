@@ -150,7 +150,7 @@ async function buildIndex() {
   return indexCache;
 }
 
-const server = new McpServer({ name: "starccm", version: "1.2.0" });
+const server = new McpServer({ name: "starccm", version: "1.3.0" });
 
 server.registerTool(
   "search_api",

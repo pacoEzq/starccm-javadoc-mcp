@@ -4,7 +4,7 @@ A small MCP server that lets an AI assistant search and read the Simcenter STAR-
 
 This repository accompanies two tutorial series published on the Siemens Simcenter community forum. The forum renders client side and is hard to index; this README is the indexable table of contents.
 
-Latest change: an optional `compile` tool that runs the `javac` shipped with STAR-CCM+ on a macro and returns its verdict, described [below](#optional-compile-a-macro-with-javac).
+Latest change: the optional API notebook also keeps the methods of each class page read with `get_doc`, described [below](#optional-an-api-notebook-that-survives-compaction).
 
 Everything that changed since the `series1` tag is in [CHANGELOG.md](CHANGELOG.md).
 
@@ -40,7 +40,7 @@ Step by step, with the Windows pitfalls (the MSIX build of Claude Desktop silent
 
 ## Optional: an API notebook that survives compaction
 
-When a long Claude Code session compacts its context, the model forgets which classes and methods it already looked up and fetches them again. Set `STARCCM_MCP_CUADERNO` (*cuaderno* is Spanish for notebook) to a folder and the server keeps one notebook file per project there: one line per class and method the session looked up, with its signature, return type and first sentence, or `No.` when the class does not have it. A fixed core of seven common pairs (`lib/cuaderno-nucleo.txt`) goes first; the rest is capped at 4,000 characters, oldest lines dropped first. The notebook never changes what `search_api` or `get_doc` return. Without the variable it does nothing.
+When a long Claude Code session compacts its context, the model forgets which classes and methods it already looked up and fetches them again. Set `STARCCM_MCP_CUADERNO` (*cuaderno* is Spanish for notebook) to a folder and the server keeps one notebook file per project there: one line per class and method the session looked up, with its signature, return type and first sentence, or `No.` when the class does not have it. Each class page read with `get_doc` also leaves one line with the methods that page declares, as `name(ParamType, ...): ReturnType`, cut at 600 characters with `(+N)` for the ones left out. A fixed core of seven common pairs (`lib/cuaderno-nucleo.txt`) goes first; the rest is capped at 4,000 characters, oldest lines dropped first. The notebook never changes what `search_api` or `get_doc` return. Without the variable it does nothing.
 
 Register the server with the variable:
 
